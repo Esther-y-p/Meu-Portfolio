@@ -1,0 +1,131 @@
+.logo{
+    background-color: black;
+    color: white;
+    padding: 20px 20px 1px 20px;
+    border-radius: 15px;
+}
+.img-logo{
+    width: 50px;
+}
+    
+.texto-financiamento{
+    margin: 0;
+}
+
+nav{
+    background-color: red;
+    border-radius: 20px 0px 20px 0px;
+    margin-left: 280px;
+    margin-top: -50px;
+    width: 550px;
+    padding: 10px;
+    word-spacing: 30px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+nav a{
+    
+    text-decoration: none;
+    color: inherit;
+    font-size: 15px;
+    margin-left: 20px;
+    
+       
+}
+nav a:hover{
+    background-color: gold;
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+    font-size: 20px;
+       
+}
+
+.container{
+    display: flex; /* Ativa Flexbox */
+    gap: 5px; /* Espaço entre as divs */
+}
+.borda{
+    border-radius: 5px;
+    background-color: silver;
+    width: 500px;
+    height: 300px;   
+    margin-top: 10px;
+    margin-left: 5px;
+    text-align: center;
+}
+.rodapé{
+
+    background-color: black;
+    color: white;
+    padding: 10px ;
+    border-radius: 10px;
+    height: 100px;
+    width: 1320px;
+}
+.fig-carros{
+    width: 200px;
+    
+}
+/*FINANCIAMENTO*/
+.form-fieldset{
+    width: 400px;
+    display: inline-block;/*serve para dividir espaço com outro "objeto"*/
+    margin-right: 10px;
+    height: 300px;
+}
+.form-input{
+    width: 250px;
+    display: inline-block;
+}
+.form-label{
+    width: 250px;
+    height: 20px;
+}
+.form-input-telefone{
+    width: 200px;
+}
+.footer {
+      background-color: #2d3436;
+      color: #dfe6e9;
+      padding: 40px 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .footer-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .footer-column {
+      flex: 1;
+      min-width: 250px;
+      margin-bottom: 20px;
+    }
+
+    .footer-column h4 {
+      margin-bottom: 15px;
+      color: #ffffff;
+    }
+
+    .footer-column p, 
+    .footer-column a {
+      color: #b2bec3;
+      text-decoration: none;
+      font-size: 14px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .footer-column a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 13px;
+      color: #b2bec3;
+    }

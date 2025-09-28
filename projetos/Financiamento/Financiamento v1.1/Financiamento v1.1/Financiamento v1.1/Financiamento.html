@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Principal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <main >
+        <h1>Financiamento</h1>
+        <div>
+            <form>
+                <fieldset class="form-fieldset">
+                    <legend>Dados Pessoais</legend>
+                    <label class="form-label">Nome: </label>
+                    <input type="text" placeholder="Digite seu nome aqui" class="form-input"><br><br><!--caixa criada para digitarem dentro-->
+                    <label class="form-label">Endereço: </label>
+                    <input type="text" placeholder="Digite seu endereço aqui" class="form-input"><br><br>
+                    <label class="form-label">Telefone: </label>
+                    <input type="text" placeholder="Digite seu telefone aqui" class="form-input-telefone"><br><br>
+                </fieldset>
+            </form>
+
+            <form>
+                <fieldset class="form-fieldset">
+                    <legend>Financiamento</legend>
+                    <label class="form-label">Veículo: </label>
+                    <input type="text" placeholder="Digite o nome do veículo aqui" class="form-input"><br><br> 
+
+                    <label class="form-label">Valor: </label>
+                    <input type="text" placeholder="Digite o valor do veículo aqui" class="form-input" id="valor"><br><br>
+
+                    <label class="form-label">Entrada: </label>
+                    <input type="text" placeholder="Digite o valor da entrada aqui" class="form-input" id="entrada"><br><br>
+
+                    <label class="form-label" >Parcelas:</label>
+                        <select id="select">
+                            <option value="1x">A vista</option>
+                            <option value="12x">12x</option>
+                            <option value="24x">24x</option>
+                            <option value="48x">48x</option>
+                        </select><br><br>
+
+                        <label class="form-label">Valor das Parcelas: </label>
+                        <input type="text" name="" id="Parcelas" placeholder="R$ 0,00" class="form-input"><br><br>
+                        <div style="text-align: center;">
+                            <button onclick="calcular()">Calcular</button><!--o calcular é uma função, pq está dentro de uma ação(onclick), está entre aspas e tem o parenteses-->
+                            <button>Limpar</button>
+                        </div>
+                </fieldset>
+            </form>
+
+        </div>
+        
+    </main>
+   <script src="js/scrip.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+}
+/* ===== LOGO FIXA ===== */
+.logo {
+  position: fixed;      /* deixa fixa na tela */
+  top: 20px;            /* distância do topo */
+  left: 20px;           /* distância da esquerda */
+  z-index: 1000;        /* fica por cima do conteúdo */
+}
+
+.logo img {
+  height: 60px;         /* tamanho da logo */
+  width: auto;
+  cursor: pointer;      /* mãozinha ao passar o mouse */
+}
+
+body {
+  background: #faf9fc;
+  color: #2a2a2a;
+  scroll-behavior: smooth;
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 10%;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+/* ===== CORES PASTEL ===== */
+:root {
+  --roxo: #a88ddb;
+  --amarelo: #FDCCC7;
+  --cinza: #6c6c6c;
+}
+
+/* ===== PORTFÓLIO ===== */
+#portfolio {
+  background-image: url("imgs/Desktop\ -\ 1\ \(2\).png"); /* troque pela sua imagem */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#portfolio h1 {
+  font-size: 8rem;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: white;
+  text-shadow: 3px 3px 12px rgba(0,0,0,0.7);
+}
+
+/* ===== SOBRE MIM ===== */
+#about {
+  background-image: url("imgs/Desktop\ -\ 2.png"); /* troque pela sua imagem */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #333;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 4rem 10%;
+  position: relative;
+}
+
+#about .text {
+  flex: 1;
+  text-align: left;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+#about .profile {
+  flex: 0 0 auto;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+#about .profile img {
+  width: 220px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ===== PROJETOS ===== */
+#projects {
+  background: var(--roxo);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 10%;
+}
+
+#projects h2 {
+  font-size: 2.5rem;
+  color: var(--amarelo);
+  margin-bottom: 2rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  background: var(--amarelo);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border-left: 6px solid var(--cinza);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* sombra padrão */
+  text-align: left;
+  color: #000;
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* animação suave */
+}
+
+/* efeito quando passa o mouse */
+.project-card:hover {
+  transform: translateY(-5px); /* levanta um pouco */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25); /* sombra mais forte */
+}
+
+
+
+
+/* ===== RODAPÉ ===== */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--roxo);
+  color: #fff;
+}
